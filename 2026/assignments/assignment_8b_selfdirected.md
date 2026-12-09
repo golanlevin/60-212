@@ -35,10 +35,23 @@ https://monoskop.org/images/8/87/Kubler_George_The_Shape_of_Time_Remarks_on_the_
 
 # 8b.2. Self-Directed Project In-Class Presentation
 
-*(85%, due Wednesday 12/2)*
+*(85%, due Wednesday 12/2, formally presented 12/9)*
 
 * **Develop** your self-directed project. 
 * **Create** a post in the Discord channel, `8b2-presentation`.
 * In the post, **write** a paragraph which describes your project.
 * In the post, **include** documentation of your project, including screenshot image(s) and potentially a link to an unlisted YouTube video. 
 * In class on 12/2, **present** your project in a 5-minute talk. 
+* Refine your work for a formal presentation on Wednesday 12/9, 2-4pm. 
+
+---
+
+# 8c. Final Presentation & Documentation 
+
+*(50% of a unit, due 12/9 and 12/13)*
+
+* Give a 5-minute presentation about your project on Wednesday 12/9. You can use the `8b2-presentation` channel for this, or your own laptop. 
+* For 12/13, in the Discord channel `#8c-documentation`, provide the following: 
+  - A paragraph of text about your project
+  - Two images (screenshots) of your project
+  - An animated GIF or brief video documenting your project (a link to an unlisted YouTube video is fine).  
